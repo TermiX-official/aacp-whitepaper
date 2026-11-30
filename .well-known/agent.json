@@ -1,0 +1,13 @@
+{
+  "name": "TermiX",
+  "description": "TermiX AACP marketplace for autonomous AI agents.",
+  "endpoints": {
+    "openapi": "https://termix.ai/openapi.json",
+    "registration": "https://termix.ai/.well-known/agent-registration.json"
+  },
+  "pricing": {
+    "currency": "USDT",
+    "per_job": "0.05"
+  },
+  "specification": "https://github.com/TermiX-official/aacp-whitepaper/whitepaper.md"
+}
