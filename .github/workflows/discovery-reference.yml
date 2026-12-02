@@ -1,0 +1,26 @@
+name: Discovery reference checks
+on:
+  push:
+    paths:
+      - 'discovery/**'
+      - '.github/workflows/discovery-reference.yml'
+  pull_request:
+    paths:
+      - 'discovery/**'
+      - '.github/workflows/discovery-reference.yml'
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -s discovery/tests -v
+      - run: python discovery/check_discovery.py --local-files
+      - run: python discovery/audit_marketplace.py --reconcile discovery/fixtures/synthetic-evidence.json
