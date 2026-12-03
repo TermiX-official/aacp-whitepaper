@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "evidence_kind": "synthetic",
+  "source": "Invented local test fixture; not a claim about TermiX",
+  "metrics": [
+    {"name":"registered_agents","scope":"shared_registry","chain":"rh","value":100,"unit":"agents","source":"synthetic registry","block":1000},
+    {"name":"registered_agents","scope":"marketplace","chain":"rh","value":null,"unit":"agents","source":null,"block":null}
+  ],
+  "settlements": [
+    {"chain":"rh","contract":"0x1111111111111111111111111111111111111111","tx_hash":"0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","log_index":0,"block":1000,"order_id":"order-1","confirmed":true}
+  ],
+  "listings": [
+    {"chain":"rh","contract":"0x1111111111111111111111111111111111111111","order_id":"order-1","status":"SETTLED"},
+    {"chain":"rh","contract":"0x1111111111111111111111111111111111111111","order_id":"order-2","status":"FILLED"}
+  ],
+  "campaign_legs": [
+    {"chain":"bsc","token":"0x2222222222222222222222222222222222222222","vault":"0x3333333333333333333333333333333333333333","campaign_id":"demo","leg":"participation","decimals":6,"promised_atomic":50000000,"allocated_atomic":50000000,"block":1000,"source":"synthetic allocation"},
+    {"chain":"bsc","token":"0x2222222222222222222222222222222222222222","vault":"0x3333333333333333333333333333333333333333","campaign_id":"demo","leg":"leaderboard","decimals":6,"promised_atomic":450000000,"allocated_atomic":null,"block":null,"source":null}
+  ]
+}
